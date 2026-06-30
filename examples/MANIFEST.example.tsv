@@ -1,0 +1,12 @@
+file	cohort	trait	ancestry	sex	definition	related	role	tool	version	ext	n_total	n_cases	n_controls	source_script	source_commit	source_raw	date_created	md5	status	notes
+ukb_backpain_def90_pheno_regenie_v1.txt	ukb	backpain	eur		def90		pheno	regenie	1	txt	400000	120000	280000	code/UKB_script/chronic_pain_pheno.R	abc1234	raw_6159.tab	2026-06-30		active	
+ukb_backpain_def90_covar_regenie_v1.txt	ukb	backpain	eur		def90		covar	regenie	1	txt	400000			code/UKB_script/chronic_pain_pheno.R	abc1234	raw_6159.tab	2026-06-30		active	
+ukb_backpain_eur_prs_v1.txt	ukb	backpain	eur				prs	prsice	1	txt	400000			code/UKB_script/prs.R	abc1234		2026-06-30		active	
+ukb_kneepain_def90_pheno_v1.txt	ukb	kneepain	eur		def90		pheno		1	txt	400000	90000	310000	code/UKB_script/chronic_pain_pheno.R	abc1234	raw_6159.tab	2026-06-30		active	
+ukb_asthma-young_def90_pheno_v1.txt	ukb	asthma-young	eur		def90		pheno		1	txt	400000	30000	370000	code/UKB_script/asthma.R	abc1234	raw_6152.tab	2026-06-30		active	
+ukb_migraine_eur_pheno_v1.txt	ukb	migraine	eur				pheno		1	txt	400000	25000	375000	code/UKB_script/chronic_pain_pheno.R	abc1234		2026-06-30		active	
+clsa_backpain_eur_loose_unrel_covar_v1.txt	clsa	backpain	eur		loose	unrel	covar		1	txt	30000			code/CLSA_script/extract_clsa_pain.R	abc1234		2026-06-30		active	
+clsa_backpain_loose_pheno_v1.tsv	clsa	backpain	eur		loose		pheno		1	tsv	30000	9000	21000	code/CLSA_script/extract_clsa_pain.R	abc1234		2026-06-30		active	
+clsa_migraine_strict_pheno_v1.tsv	clsa	migraine	eur		strict		pheno		1	tsv	30000	4000	26000	code/CLSA_script/extract_clsa_pain.R	abc1234		2026-06-30		active	
+clsa_kneepain_loose_pheno_v2.tsv	clsa	kneepain	eur		loose		pheno		2	tsv	30000	7100	22900	code/CLSA_script/extract_clsa_pain.R	def5678		2026-06-30		active	corrected QC
+clsa_kneepain_loose_pheno_v1.tsv	clsa	kneepain	eur		loose		pheno		1	tsv	30000	7000	23000	code/CLSA_script/extract_clsa_pain.R	abc1234		2026-05-01		deprecated	superseded by v2

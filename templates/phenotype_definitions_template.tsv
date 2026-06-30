@@ -1,0 +1,7 @@
+trait	definition	cohort	fields_used	codes	threshold	description
+backpain	loose	ukb	6159	pain type includes back	any visit	Self-reported back pain in the last month, broad inclusion. Confirm field and codes against source.
+backpain	strict	ukb	6159;3571	pain type includes back; back pain duration	pain for 3 months or more	Chronic back pain, restricted definition. Confirm fields and threshold.
+backpain	def90	ukb	to-confirm	to-confirm	probability 0.90	The 90 percent certainty definition. Transcribe the exact rule from the source paper or script.
+mcp	nada	ukb	6159	count of pain sites	multisite rule	Multisite chronic pain, the definition you label Nada. Transcribe exact site count and duration rule.
+asthma	loose	clsa	to-confirm	to-confirm	any visit	Self-reported asthma, broad. Confirm CLSA variable names.
+asthma-child	loose	ukb	to-confirm	age at onset	onset below threshold age	Childhood-onset asthma. Confirm onset field and age cutoff.

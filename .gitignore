@@ -1,0 +1,70 @@
+# ============================================================================
+# DATA MUST NEVER BE COMMITTED. This file blocks data, generated plans, logs and
+# filled registers. Only code, conventions, templates and the catalog belong in
+# this repository. UK Biobank and CLSA data stay on the secure environment.
+# ============================================================================
+
+# Cohort data trees (if anyone clones into or beside a data folder)
+PHENOTYPE/
+PHENOTYPE_v*/
+*_legacy_*/
+CLSA/
+UKB/
+
+# Genotype and large binary data
+*.bed
+*.bim
+*.fam
+*.bgen
+*.pgen
+*.psam
+*.pvar
+*.genome
+*.vcf
+*.vcf.gz
+*.bcf
+
+# Tabular and phenotype data extracts
+*.tab
+*.ssv
+*.pheno
+*.sample
+
+# Spreadsheets and raw dictionaries with potential data
+*.xlsx
+*.xlsm
+*.xls
+
+# Generated artifacts (regenerate locally, do not commit)
+rename_plan*.tsv
+*_MIGRATION_LOG_*.tsv
+*CHECKSUMS*.txt
+*inventory*.tsv
+*.tar.gz
+_QUARANTINE/
+
+# Filled registers (keep only the templates in templates/)
+MANIFEST.tsv
+phenotype_definitions.tsv
+**/metadata/MANIFEST.tsv
+**/metadata/phenotype_definitions.tsv
+
+# Allow the examples and templates explicitly (they are safe, illustrative)
+!examples/MANIFEST.example.tsv
+!examples/rename_plan.example.tsv
+!templates/MANIFEST_template.tsv
+!templates/phenotype_definitions_template.tsv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS and editor junk
+.DS_Store
+__MACOSX/
+*~
+*.swp
+.Rhistory
+.RData

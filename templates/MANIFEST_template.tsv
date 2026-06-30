@@ -1,0 +1,3 @@
+file	cohort	trait	ancestry	sex	definition	related	role	tool	version	ext	n_total	n_cases	n_controls	source_script	source_commit	source_raw	date_created	md5	status	notes
+ukb_backpain_def90_pheno_regenie_v1.txt	ukb	backpain	eur		def90		pheno	regenie	1	txt		 	 	code/UKB_script/chronic_pain_pheno.R	abc1234	raw_6159.tab	2026-06-30	 	active	example row, fill counts and md5
+clsa_migraine_strict_pheno_v1.tsv	clsa	migraine	eur		strict		pheno		1	tsv	 	 	 	code/CLSA_script/extract_clsa_pain.R	abc1234	All_variables_CLSA.xlsx	2026-06-30	 	active	example row
